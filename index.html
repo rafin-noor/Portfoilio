@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./root.css">
+    <link rel="stylesheet" href="./header.css">
+    <link rel="stylesheet" href="./main.css">
+    <link rel="stylesheet" href="./footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" 
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="container">
+
+  <section class="header-container">
+
+    <section class="nav-container">
+      <div class="nav">
+        <div class="start">
+          <h3>Get Started</h3>
+        </div>
+        <div class="logo">
+          <h3> John Smith </h3>
+        </div>
+        <div id="right-menu-icon-id" class="right-menu-icon">
+          <img src="./image/nav/Menu.png">
+        </div>
+      </div>
+    </section>
+
+    <section class="banner-container">
+      <div class="banner-title">
+        <h1>Journey through creativity explore the artistry within</h1>
+      </div>
+      <div class="banner-desc">
+        <p>
+          Dive into a world of creativity. Explore captivating visuals and 
+          innovative designs that speak volumes.Join us in a <br> journey where 
+          every click unveils inspiration. Welcome to a space where creativity 
+          knows no bounds
+        </p>
+      </div>
+      <div class="banner-profile-container">
+        <div class="banner-profile-desc">
+          <div class="work-icon-container">
+            <h1>CHECK WORKS</h1>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="check-icon">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+            </svg>            
+          </div>
+        </div>
+        <div class="banner-image-container">
+          <img id="banner-image-id" src="./image/banner/profile.png">
+        </div>
+      </div>
+      <div class="complete-project-container">
+        <div class="complete-project-card">
+          <h1>20+</h1>
+          <p>Projects Completed</p>
+        </div>
+        <div class="complete-project-card">
+          <h1>50+</h1>
+          <p>total clients</p>
+        </div>
+        <div class="complete-project-card">
+          <h1>2+</h1>
+          <p>years of
+            experience </p>
+        </div>
+        <div class="complete-project-card">
+          <h1>3+</h1>
+          <p>worked with
+            agencies</p>
+        </div>
+      </div>
+    </section>
+
+  </section>
+
+  <main>
+    <!-- Projects Section Starts-->
+
+    <section style="height: 100%; margin-top: 80px;"class="my-project-container">
+      <div class="section-title">
+       <h1>//MY PROJECTS</h1>
+      </div>
+      <div id="my_projects" class="projects">
+        <div class="project">
+         <img src="./image/project/image_3.png" alt="" >
+        </div>      
+        <div class="project">
+         <img src="./image/project/image_4.png" alt="" >
+        </div>  
+        <div class="project">
+         <img src="./image/project/image_5.png" alt="" >
+        </div>  
+        <div class="project">
+         <img src="./image/project/image_6.png" alt="" >
+        </div>  
+      </div>
+      <div class="check-all-projects">
+       <button onclick="handle_show_project()">Check All Projects</button>
+      </div>
+    </section>
+
+    <!-- Project Section ends -->
+
+    
+
+    <!-- Blog Section Starts -->
+
+    <section style="height: 100%; margin-top: 80px;"class="my-blog-container">
+
+      <div class="section-title">
+       <h1>//MY BLOGS</h1>
+      </div>
+      <div id="my-blogs" class="my-blogs">
+        <div class="blog">
+          <div class="img">
+            <img src="./image/blogs/blog_1.png" alt="">
+          </div>
+          <div class="tag">
+            <h1>UI/UX Design</h1>
+          </div>
+          <div class="date_and_name">
+
+            <div class="date">
+            <div class="round-date"></div>
+            <div class="">
+              <span>10 Nov, 2023</span>
+            </div>
+            </div>
+
+          <div class="date">
+            <div class="round-name"></div>
+            <div class="">
+              <span>John Smith</span>
+            </div>
+          </div>
+
+          </div>
+          <div class="blog-title">
+            <h1>Design Unraveled: Behind <br>the Scenes of UI/UX Magic</h1>
+          </div>
+        </div>
+        <div class="blog">
+        <div class="img">
+          <img src="./image/blogs/blog_2.png" alt="">
+        </div>
+        <div class="tag">
+          <h1>UI/UX Design</h1>
+        </div>
+        <div class="date_and_name">
+
+          <div class="date">
+            <div class="round-date"></div>
+            <div class="">
+              <span>10 Nov, 2023</span>
+            </div>
+          </div>
+
+          <div class="date">
+            <div class="round-name"></div>
+            <div class="">
+              <span>John Smith</span>
+            </div>
+          </div>
+
+        </div>
+        <div class="blog-title">
+          <h1>Mastering Web Design: Blending <br>Art and Tech for Digital <br>Brilliance</h1>
+        </div>
+        </div>
+        <div class="blog">
+        <div class="img">
+          <img src="./image/blogs/blog_3.png" alt="">
+        </div>
+        <div class="tag">
+          <h1>UI/UX Design</h1>
+        </div>
+        <div class="date_and_name">
+
+          <div class="date">
+            <div class="round-date"></div>
+            <div class="">
+              <span>10 Nov, 2023</span>
+            </div>
+          </div>
+
+          <div class="date">
+            <div class="round-name"></div>
+            <div class="">
+              <span>John Smith</span>
+            </div>
+          </div>
+
+        </div>
+        <div class="blog-title">
+          <h1>Launching Your Code: <br>Rocketing to New Heights in <br>Web Development</h1>
+        </div>
+        </div>
+      </div>
+      <div class="check-all-blogs">
+        <button>Check All Blogs</button>
+      </div>
+      
+    </section>
+
+    <!-- Blog Setion Ends -->
+
+
+    <!-- Testimonial section starts -->
+
+    <section style=" height:100%; margin-top: 80px">
+      <div class="testimonial-title">
+        <h1 id="testimonial-title">Testimonials</h1>
+        <p id="testimonial-desc">
+          Explore client testimonials sharing our collaborative journey from concept to execution. 
+          Witness the impact of dedication,<br> expertise, and creative solutions on their projects. 
+          Let these stories inspire confidence for your next venture
+        </p>
+      </div>
+      <div style="margin-top: 80px" class="testimonial-cards">
+        <div class="left-side-card-top">
+          <div class="left-side-single-card">
+            <div>
+              <img src="./image/testimonial/test_1.png" alt="" >
+            </div>
+            <div>
+              <h1 class="left-side-card-top-title">“Exceptional Service, <br>Outstanding Results!”</h1>
+              <p class="left-side-card-top-desc">Exceptional experience with this team! Their commitment to excellence and creativity surpassed my expectations. 
+                From concept to delivery, they turned my vision into a remarkable reality.
+                 Highly recommended for outstanding results!
+              </p>
+  
+            </div>
+          </div>
+          <div class="left-side-single-card">
+            <div>
+              <h1 class="left-side-card-top-title">“Impressive Results, <br>Seamless Collaboration!”</h1>
+              <p class="left-side-card-top-desc">
+                Delighted with this team! Seamless collaboration,
+                attention to detail, and creative expertise exceeded my expectations. 
+                From concept to execution, they brought my ideas to life with impressive results. 
+                Highly recommended for a top-notch experience.
+              </p>
+            </div>
+            <div>
+              <img src="./image/testimonial/test_2.png" alt="" >
+            </div>
+          </div>
+        </div>
+        <div class="right-side-card">
+          <div class="right-side-single-card">
+            <div>
+              <img class="right-side-single-card-image" src="./image/testimonial/test_3.png" alt="" >
+            </div>
+            <div>
+              <h1 class="left-side-card-top-title">“Exceeding Expectations<br> Every Time!”</h1>
+              <p class="left-side-card-top-desc">
+                Consistently exceeding expectations, this team excels in excellence and creative prowess. 
+                From concept to delivery, highly recommended for exceptional service and outstanding results.
+              </p>
+  
+            </div>
+          </div>
+        
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial section ends -->
+
+  </main>
+  
+  <footer>
+    <!-- form and contact section starts-->
+
+    <section class="footer-container">
+
+      <div class="left-footer-form">
+        <div class="left-footer-form-title">
+          <h1 id="left-footer-form-title">// wanna work together?</h1>
+        </div>
+        <form onsubmit="handlecontact(event)"  class="my-form">
+          <input  class="input"  type="text" name="name" placeholder="YOUR NAME">
+          <input  class="input"  type="email" name="email" placeholder="YOUR EMAIL">
+          <input 
+            style="margin-top: 70px;" 
+            class="input"  
+            type="text"  
+            name="message"
+            placeholder="YOUR MESSAGE" >
+          
+          <button type="submit" id="send-btn">SEND</button>
+        </form>
+        <div style="margin-top: 20px;" id="show_the_text">
+
+        </div>
+      </div>
+
+      <div class="right-footer-contact">  
+        <div class="contact-title">
+          <h1 id="contact-title">others way to contact</h1>
+        </div>
+        <div class="contact-desc">
+          <p id="email-info">portfolio@gmail.com</p>
+          <p id="num-info">+880 18000 00000</p>
+        </div>
+        <div class="social-icon">
+          <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://x.com/?lang=en"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://www.linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+    </section>
+    
+    <!-- form and contact section ends-->
+    <div style="padding: 25px 55px;">
+      <hr/>
+    </div>
+
+    <div class='copyright_section'>
+      <h1 style="text-align: center; margin: 25px 0px; padding-bottom: 40px;">© 2023, John Smith. All rights Reserved</h1>
+    </div>   
+    
+  </footer>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
